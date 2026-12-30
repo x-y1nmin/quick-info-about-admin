@@ -4,6 +4,7 @@
 ┆  ✩   —   yin , x , or z !
 
 ☾  ┊ any / prns
+
 ✩ ┊ afab , istj , AEST
 
 ☾  ┊ im generally always seen on PT, generally around behind the bakery/ HOYO area, so feel free to int or sit with me. 
@@ -11,6 +12,7 @@
       i AM however very socally awkward; so chances are i wont say anything but i'll notice for sure unless im sleeping ! 
       speaking of which, i generally have my current state in my user (s/Offtab, s/Afk, or sleeping/resting) and if i have none, 
       that generally means I'm on tab.
+      
 ✩ ┊ mention the High Cloud Quintet from Honkai: Star Rail/ show me a pony of one of them and i'll lit love you 4ever. 
      ough i love them. im a heavy LiuBai lover and have drawn my favourite yuri so much. <3
 
